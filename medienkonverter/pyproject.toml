@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mediabox"
+version = "1.0.0"
+description = "Medien-Konverter-Toolbox für Entwickler: Video, Audio und Bild über FFmpeg (GUI + CLI)"
+requires-python = ">=3.9"
+readme = "README.md"
+
+[project.optional-dependencies]
+dnd = ["tkinterdnd2"]
+ffmpeg = ["imageio-ffmpeg"]
+
+[project.scripts]
+mediabox = "mediabox.cli:main"
+
+[project.gui-scripts]
+mediabox-gui = "mediabox.gui:run_gui"
+
+[tool.setuptools]
+packages = ["mediabox"]
